@@ -1,0 +1,42 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+.venv/
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# MacOS / Linux hidden files
+.DS_Store
+*.swp
+*.swo
+*.swn
+
+# Python logs
+*.log
+
+# Data files (if you don’t want to track large datasets)
+data/*.csv
+data/*.pkl
+data/*.h5
+
+# Models
+models/*.pkl
+
+# Streamlit cache
+.streamlit/
+
+# IDE-specific files
+.vscode/
+.idea/
+
+# Environment files
+*.env
